@@ -1,0 +1,63 @@
+
+[
+    {
+        "message": "I want to check my exam results",
+        "expected_category": "Academic"
+    },
+    {
+        "message": "My marks are not updated",
+        "expected_category": "Academic"
+    },
+    {
+        "message": "I need help with my subject registration",
+        "expected_category": "Academic"
+    },
+    {
+        "message": "I need a bonafide certificate",
+        "expected_category": "Administrative"
+    },
+    {
+        "message": "I have a problem with my college fees",
+        "expected_category": "Administrative"
+    },
+    {
+        "message": "How can I apply for admission",
+        "expected_category": "Administrative"
+    },
+    {
+        "message": "I forgot my password",
+        "expected_category": "Technical"
+    },
+    {
+        "message": "My Wi-Fi is not working",
+        "expected_category": "Technical"
+    },
+    {
+        "message": "I cannot login to the college portal",
+        "expected_category": "Technical"
+    },
+    {
+        "message": "I want to book a computer laboratory",
+        "expected_category": "Laboratory"
+    },
+    {
+        "message": "The laboratory equipment is not working",
+        "expected_category": "Laboratory"
+    },
+    {
+        "message": "I need help with my laboratory experiment",
+        "expected_category": "Laboratory"
+    },
+    {
+        "message": "Tell me a funny joke",
+        "expected_category": "Invalid"
+    },
+    {
+        "message": "What is your favourite movie",
+        "expected_category": "Invalid"
+    },
+    {
+        "message": "Tell me about cricket",
+        "expected_category": "Invalid"
+    }
+]

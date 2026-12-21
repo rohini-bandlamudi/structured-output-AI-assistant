@@ -1,0 +1,35 @@
+
+[
+    {
+        "message": "Where can I find my semester grades?",
+        "expected_category": "academic"
+    },
+    {
+        "message": "How can I check my exam timetable?",
+        "expected_category": "academic"
+    },
+    {
+        "message": "I need a transfer certificate from college.",
+        "expected_category": "administrative"
+    },
+    {
+        "message": "Where can I submit my scholarship application?",
+        "expected_category": "administrative"
+    },
+    {
+        "message": "My college website is not loading.",
+        "expected_category": "technical"
+    },
+    {
+        "message": "I am unable to connect to campus internet.",
+        "expected_category": "technical"
+    },
+    {
+        "message": "Can I use the mechanical laboratory?",
+        "expected_category": "laboratory"
+    },
+    {
+        "message": "I need to perform an experiment in the physics lab.",
+        "expected_category": "laboratory"
+    }
+]
